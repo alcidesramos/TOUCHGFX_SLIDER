@@ -1,0 +1,15 @@
+       HAL_TIM_Base_Start_IT(&htim10);
+ 	ILI9341_Init();
+ 	ILI9341_direction(Horizontal_Inv);
+ 	XPT2046_Init();
+
+
+
+
+
+
+extern void touchgfxSignalVSync(void);
+		if (htim->Instance == TIM10)
+		{
+		touchgfxSignalVSync();
+	}

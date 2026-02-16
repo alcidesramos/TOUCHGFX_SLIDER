@@ -1,0 +1,72 @@
+uint8_t suiche=1;
+uint32_t tft_count;
+
+
+tft_count=uwTick;
+
+
+
+
+
+extern uint8_t suiche;
+extern uint32_t tft_count;
+#include "main.h"
+
+
+//en el procedimiento pantalla 1
+
+void Screen1View::CAMBIAPANTALLA()
+
+{
+
+	if(HAL_GPIO_ReadPin(SW_GPIO_Port, SW_Pin)==0)
+		{
+
+
+if (uwTick-tft_count>500)
+{
+		switch (suiche) {
+			case 1:
+				  suiche =2;
+				  tft_count=uwTick;
+				  handleKeyEvent(suiche);
+				  break;
+
+			}
+}
+
+		}
+
+}
+
+
+//en el procedimeinto pantalla 2
+extern uint8_t suiche;
+extern uint32_t tft_count;
+#include "main.h"
+void Screen2View::CAMBIAPANTALLA()
+
+{
+
+
+		if (HAL_GPIO_ReadPin(SW_GPIO_Port, SW_Pin)==0)
+
+		{
+			if (uwTick-tft_count>500)
+		  {
+			switch (suiche) {
+				case 2:
+					  suiche =1;
+					  tft_count=uwTick;
+					  handleKeyEvent(suiche);
+					  break;
+
+
+				}
+
+		  }
+
+				}
+
+
+}

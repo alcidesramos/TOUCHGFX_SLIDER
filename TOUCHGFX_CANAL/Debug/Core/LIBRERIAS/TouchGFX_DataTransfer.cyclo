@@ -1,0 +1,3 @@
+../Core/LIBRERIAS/TouchGFX_DataTransfer.c:15:10:touchgfxDisplayDriverTransmitActive	1
+../Core/LIBRERIAS/TouchGFX_DataTransfer.c:20:6:touchgfxDisplayDriverTransmitBlock	1
+../Core/LIBRERIAS/TouchGFX_DataTransfer.c:27:6:HAL_SPI_TxCpltCallback	2

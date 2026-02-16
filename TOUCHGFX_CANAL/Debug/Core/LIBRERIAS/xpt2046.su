@@ -1,0 +1,8 @@
+../Core/LIBRERIAS/xpt2046.c:57:13:XPT2046_SetCS	8	static
+../Core/LIBRERIAS/xpt2046.c:62:13:XPT2046_ResetCS	8	static
+../Core/LIBRERIAS/xpt2046.c:67:13:XPT2046_Write_Byte	16	static
+../Core/LIBRERIAS/xpt2046.c:77:17:XPT2046_Read_AD	24	static
+../Core/LIBRERIAS/xpt2046.c:101:16:besttwoavg	24	static
+../Core/LIBRERIAS/xpt2046.c:115:6:XPT2046_Init	4	static
+../Core/LIBRERIAS/xpt2046.c:120:6:XPT2046_Update	40	static
+../Core/LIBRERIAS/xpt2046.c:158:9:XPT2046_IsReasonable	16	static
